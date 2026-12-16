@@ -1,0 +1,103 @@
+//hello world in some "ALMOST" well-known progamming languages:
+//C++
+#include <bits/stdc++.h>
+using namespace std;
+int main() {
+    cout << "Hello, World!";
+    return 0;
+}
+//C
+#include <stdio.h>
+int main() {
+    printf("Hello, World!");
+    return 0;
+}
+//Pascal
+begin
+    writeln('Hello, World!');
+end.
+//Python
+print("Hello, World!")
+//Java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+//C#
+using System;
+class Program {
+    static void Main() {
+        Console.WriteLine("Hello, World!");
+    }
+}
+//JavaScript
+console.log("Hello, World!");
+//TypeScript
+console.log("Hello, World!");
+//PHP
+<?php
+echo "Hello, World!";
+?>
+//Go
+package main
+import "fmt"
+func main() {
+    fmt.Println("Hello, World!")
+}
+//Rust
+fn main() {
+    println!("Hello, World!");
+}
+//Kotlin
+fun main() {
+    println("Hello, World!")
+}
+//Swift
+print("Hello, World!")
+//Dart
+void main() {
+  print('Hello, World!');
+}
+//Ruby
+puts "Hello, World!"
+//Lua
+print("Hello, World!")
+//Perl
+print "Hello, World!\n";
+//R
+print("Hello, World!")
+//Scala
+object Main extends App {
+  println("Hello, World!")
+}
+//Haskell
+main = putStrLn "Hello, World!"
+//Bash
+echo "Hello, World!"
+//SQL
+SELECT 'Hello, World!';
+//Fortran
+program hello
+    print *, "Hello, World!"
+end program hello
+//Assembly (x86-64 NASM Linux)
+section .data
+msg db "Hello, World!", 10
+len equ $ - msg
+section .text
+global _start
+_start:
+    mov rax, 1
+    mov rdi, 1
+    mov rsi, msg
+    mov rdx, len
+    syscall
+    mov rax, 60
+    xor rdi, rdi
+    syscall
+//Brainfuck
+++++++++[>++++[>++>+++>+++>+<<<<-]>+>+>->>+[<]<-]>>.>---.+++++++..+++.>>.<<-.<.+++.------.--------.>>+.>++.
+//Binary (ASCII)
+01001000 01100101 01101100 01101100 01101111 00101100 00100000 01010111 01101111 01110010 01101100 01100100 00100001
+//thx for reading and im trying to wasting your time lolo
